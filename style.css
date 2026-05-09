@@ -1,0 +1,288 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #6b0de6cf;
+}
+.heading{
+    margin-bottom: 30px;
+    font-size: 60px;
+    color: #e2dddd;
+}
+.main{
+    border-radius: 30px;
+    border-bottom: 10px solid rgb(168, 168, 194);
+    border-right: 10px solid rgb(168, 168, 194);
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 35%;
+    height: 70%;
+}
+.firstDiv, .secondDiv{
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#newPass, #range{
+    width: 80%;
+    height: 100%;
+    background-color: #e7bff8;
+    border-radius: 10px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    size: 2em;
+}
+#range{
+    height: 25%;
+}
+#copyBtn, #rangeval{
+    scale: 2;
+}
+.SecondDiv {
+    height: 20%;
+}
+input[type="range"] {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 100%;
+    background: #e7bff8;
+    outline: none;
+    border-radius: 20px;
+    transition: 0.2s;
+}
+
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 35px;
+    height: 35px;
+    background: #6b0de6cf;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.2s;
+}
+.thirdDiv{
+    font-size: 30px;
+    margin-top: 35px;
+    width: 80%;
+    height: 35%;
+    font-weight: 600;
+}
+.label{
+    margin-left: 10px;
+    width: 100%;
+    height: 100%;
+}
+input[type="checkbox"]{
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+#genPass {
+    width: 80%;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em;
+    background: #d5a5a5;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#genPass:hover {
+    background: #d5a5a5;
+    transform: scale(1.1);
+}
+
+
+
+@media screen and (max-width: 768px) {
+    .heading{
+        margin-top: 20px;
+        margin-bottom: 30px;
+        font-size: 50px;
+        color: #e2dddd;
+    }
+    .main {
+        width: 80%;
+        height: 80%;
+    }
+    .firstDiv,
+    .SecondDiv {
+        height: 15%;
+    }
+    #newPass,
+    #range {
+        font-size: 1.5em;
+    }
+    .thirdDiv {
+        font-size: 20px;
+    }
+    .inputDiv {
+        height: 15%;
+    }
+    #genPass {
+        font-size: 1.2em;
+    }
+
+    input[type="range"] {
+        width: 100%;
+        height: 100%;
+        background: #d5a5a5;
+        outline: none;
+        border-radius: 20px;
+        transition: 0.2s;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+        width: 30px;
+        height: 30px;
+        background: #6b0de6cf;
+        border-radius: 50%;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    input[type="checkbox"] {
+        width: 20px;
+        height: 20px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    #copyBtn,
+    #rangeVal {
+        scale: 2;
+    }
+
+    #genPass:hover {
+        background: #d5a5a5;
+        transform: scale(1.1);
+    }
+
+    #genPass {
+        width: 80%;
+        height: 10%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 1.5em;
+        background: #d5a5a5;
+        border-radius: 20px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    #genPass:hover {
+        background: #d5a5a5;
+        transform: scale(1.1);
+    }
+
+    #genPass {
+        font-size: 1.2em;
+    }
+
+    
+} 
+
+@media screen and (max-width: 425px) {
+    .heading{
+        margin-top: 20px;
+        margin-bottom: 30px;
+        font-size: 30px;
+        color: #e2dddd;
+    }
+    .main {
+        width: 90%;
+        height: 90%;
+    }
+    .firstDiv,
+    .SecondDiv {
+        height: 15%;
+    }
+    #newPass,
+    #range {
+        font-size: 1.5em;
+    }
+
+    .thirdDiv {
+        font-size: 20px;
+    }
+
+    .inputDiv {
+        height: 15%;
+    }
+
+    #genPass {
+        font-size: 1.2em;
+    }
+
+    input[type="range"] {
+        width: 100%;
+        height: 100%;
+        background: #d5a5a5;
+        outline: none;
+        border-radius: 20px;
+        transition: 0.2s;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+        width: 30px;
+        height: 30px;
+        background: #6b0de6cf;
+        border-radius: 50%;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    input[type="checkbox"] {
+        width: 20px;
+        height: 20px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    #copyBtn,
+    #rangeVal {
+        scale: 2;
+    }
+
+    #genPass:hover {
+        background: #d5a5a5;
+        transform: scale(1.1);
+    }
+
+    #genPass {
+        width: 80%;
+        height: 10%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 1.5em;
+        background: #d5a5a5;
+        border-radius: 20px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+    
+}
